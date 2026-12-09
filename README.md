@@ -4,7 +4,7 @@
   <img src="https://github.com/user-attachments/assets/5123549c-ea3f-4c86-9b9a-b2c45930d6a8" alt="Banner" width="80%">
 </p>
 
-Welcome to my GitHub profile! I'm a **Senior Data Engineer** with over 10 years of experience in **data management, business strategy, and software development**. I specialize in creating scalable data solutions, automating workflows, and driving innovation through data-driven decision-making. My passion lies at the intersection of **math, economics, and technology**, where I build tools and platforms that solve real-world problems.
+Welcome to my GitHub profile! I'm a **Senior Data Engineer and platform architect** with over 10 years of experience in **data management, business strategy, and software development**. I build data platforms that many teams can safely build on, especially when the data is sensitive: clean models, governed access, and lineage and audit from day one. My passion lies at the intersection of **math, economics, and technology**, where I build tools and platforms that solve real-world problems.
 
 ---
 
@@ -14,9 +14,11 @@ Welcome to my GitHub profile! I'm a **Senior Data Engineer** with over 10 years 
   <img src="https://github.com/user-attachments/assets/c2a89f61-2334-4308-ad76-2c7f79ee2a67" alt="About Me" width="50%">
 </p>
 
-- 🔭 I’m currently working on **innovating processes and products** as a Senior Data Engineer at **Allegheny County Department of Human Services**.
-- 🌱 I’m learning **advanced statistical modeling** and **machine learning techniques** to enhance data-driven decision-making.
-- 💬 Ask me about **Python, SQL, data pipelines, or startups**—I’m always up for a chat!
+- 🔭 I’m currently the **architect and technical lead for shared data platforms** at **Allegheny County Department of Human Services**: one trustworthy, auditable picture of each client across many human-services applications.
+- 🗺️ I’m building **Pirate Maps**, a GIS platform built on the idea that spatial data is only useful if you can trust it.
+- 🎙️ Previously I was lead engineer for **Glow** at **Libsyn**, a paid-membership product for podcast creators, and built its fraud protection.
+- 🌱 I’m learning **formal proofs in Lean 4** and how to run **LLMs and AI agents on my own hardware**.
+- 💬 Ask me about **Python, SQL, data pipelines, data governance, GIS, or startups**—I’m always up for a chat!
 - ⚡ Fun fact: I believe in the power of **data to transform industries** and **tech to shape the future**.
 
 ---
@@ -35,13 +37,19 @@ Here are some of the tools and technologies I use:
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
 ![Great Expectations](https://img.shields.io/badge/Great_Expectations-00A88F?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTAgMjUwIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTI1IDBDNTYuNSAwIDAgNTYuNSAwIDEyNXM1Ni41IDEyNSAxMjUgMTI1IDEyNS01Ni41IDEyNS0xMjVTMTkzLjUgMCAxMjUgMHoiLz48L3N2Zz4K)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
 ## 🎯 Interests
 
-- **Math & Statistics**: Solving problems with data and algorithms.
+- **Math & Statistics**: Solving problems with data and algorithms, and lately number theory and formal proofs.
 - **Economics**: Exploring market trends and behavioral economics.
+- **GIS & Spatial Data**: Making maps people can trust.
 - **Startups**: Building innovative solutions and scaling businesses.
 - **Tech Development**: Creating tools and platforms that drive impact.
 
